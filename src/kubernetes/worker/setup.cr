@@ -50,7 +50,7 @@ class Kubernetes::Worker::Setup
 
     worker_count.times { workers_ready_channel.receive }
 
-    wait_for_one_worker_to_be_ready(first_master_instance, workers.map(&.name))
+    # wait_for_one_worker_to_be_ready(first_master_instance, workers.map(&.name))
 
     workers
   end
